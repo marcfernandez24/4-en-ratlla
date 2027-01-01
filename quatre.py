@@ -79,6 +79,7 @@ def demana_columna(tauler):
                 valida = True
             else:
                 print("Columna no vàlida.")
+        
         else:
             print("Has d'introduir un número.")
 
